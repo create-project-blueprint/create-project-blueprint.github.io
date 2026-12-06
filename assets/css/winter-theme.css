@@ -1,0 +1,461 @@
+/* Static Winter & Subtle Holiday Theme for Create: Project Blueprint
+ * Pure CSS + inline SVG data URIs (no external requests, works on all subpaths).
+ */
+
+:root {
+    --cpb-frost-border: rgba(226, 232, 240, 0.34);
+    --cpb-frost-sheen: rgba(226, 232, 240, 0.12);
+    --cpb-snow-cap-wide: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 16' fill='none'%3E%3Cpath d='M3 10.5C18 4.2 40 1.4 68 3.2C92 4.8 112 1 140 2.6C168 4.2 194 3.4 217 10.5C201 13 177 11.2 150 13.4C122 15.4 92 11.4 64 13.4C38 15.2 18 12.6 3 10.5Z' fill='url(%23sn)'/%3E%3Cpath d='M12 8.2C35 3.6 58 3.2 84 4.4C110 5.6 134 2.4 164 4C185 5 201 5.8 210 8.5' stroke='%23ffffff' stroke-opacity='.88' stroke-width='1.2' stroke-linecap='round'/%3E%3Cdefs%3E%3ClinearGradient id='sn' x1='110' y1='1' x2='110' y2='15' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23ffffff' stop-opacity='.96'/%3E%3Cstop offset='.6' stop-color='%23e0f2fe' stop-opacity='.8'/%3E%3Cstop offset='1' stop-color='%23bae6fd' stop-opacity='.14'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+    --cpb-snow-cap-sm: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 14' fill='none'%3E%3Cpath d='M2 9.2C16 3.5 34 1.6 55 3C75 4.4 92 2.6 108 9.2C93 11.6 74 10 55 11.8C35 13.4 17 11.2 2 9.2Z' fill='url(%23c1)'/%3E%3Cpath d='M10 7.2C27 3.4 47 3.2 68 4.2C84 5 96 5.4 102 7.5' stroke='%23ffffff' stroke-opacity='.86' stroke-width='1.1' stroke-linecap='round'/%3E%3Cdefs%3E%3ClinearGradient id='c1' x1='55' y1='1' x2='55' y2='13' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23ffffff' stop-opacity='.94'/%3E%3Cstop offset='.6' stop-color='%23e0f2fe' stop-opacity='.74'/%3E%3Cstop offset='1' stop-color='%23bae6fd' stop-opacity='.12'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+    --cpb-snow-cap-inner: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 11' fill='none'%3E%3Cpath d='M0 0H120C107 5.8 92 4.2 74 7.4C56 10.4 36 4.8 19 7.6C8 9.2 3 5.2 0 0Z' fill='url(%23si)'/%3E%3Cpath d='M6 1.2C26 4.8 46 3.5 68 5.2C88 6.8 102 3.8 114 1.2' stroke='%23ffffff' stroke-opacity='.45' stroke-width='.9' stroke-linecap='round'/%3E%3Cdefs%3E%3ClinearGradient id='si' x1='60' y1='0' x2='60' y2='10' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23ffffff' stop-opacity='.8'/%3E%3Cstop offset='.55' stop-color='%23e0f2fe' stop-opacity='.4'/%3E%3Cstop offset='1' stop-color='%23bae6fd' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+    /* Antigravity-style fine crystalline edge frost + stippled ice dust (no background rect = zero seams) */
+    --cpb-frost-tr: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 84' fill='none'%3E%3Cg stroke='%23f1f5f9' stroke-linecap='round'%3E%3Cpath d='M140 3L110 14M139 0L123 26M129 0L104 22M117 1L135 34M139 16L100 6M136 10L118 40M109 3L126 24M140 27L112 38M123 5L90 11M133 22L108 50' stroke-width='.55' stroke-opacity='.26'/%3E%3Cpath d='M138 6L128 3L132 18M126 2L137 14L118 11M140 13L124 22L135 30M114 2L106 12' stroke-width='.45' stroke-opacity='.34'/%3E%3C/g%3E%3Cg fill='%23f8fafc'%3E%3Ccircle cx='136' cy='4' r='.95' opacity='.62'/%3E%3Ccircle cx='130' cy='8' r='.75' opacity='.54'/%3E%3Ccircle cx='123' cy='5' r='.65' opacity='.48'/%3E%3Ccircle cx='134' cy='13' r='.85' opacity='.52'/%3E%3Ccircle cx='126' cy='15' r='.55' opacity='.42'/%3E%3Ccircle cx='118' cy='9' r='.75' opacity='.44'/%3E%3Ccircle cx='111' cy='6' r='.55' opacity='.38'/%3E%3Ccircle cx='104' cy='10' r='.65' opacity='.32'/%3E%3Ccircle cx='132' cy='21' r='.75' opacity='.44'/%3E%3Ccircle cx='124' cy='23' r='.55' opacity='.34'/%3E%3Ccircle cx='115' cy='18' r='.8' opacity='.3'/%3E%3Ccircle cx='107' cy='16' r='.45' opacity='.24'/%3E%3Ccircle cx='98' cy='7' r='.55' opacity='.24'/%3E%3Ccircle cx='90' cy='12' r='.45' opacity='.18'/%3E%3Ccircle cx='81' cy='7' r='.5' opacity='.14'/%3E%3Ccircle cx='136' cy='29' r='.65' opacity='.36'/%3E%3Ccircle cx='128' cy='31' r='.55' opacity='.28'/%3E%3Ccircle cx='119' cy='27' r='.7' opacity='.24'/%3E%3Ccircle cx='110' cy='25' r='.45' opacity='.18'/%3E%3Ccircle cx='101' cy='21' r='.5' opacity='.15'/%3E%3Ccircle cx='135' cy='38' r='.55' opacity='.26'/%3E%3Ccircle cx='126' cy='40' r='.6' opacity='.22'/%3E%3Ccircle cx='116' cy='36' r='.45' opacity='.16'/%3E%3Ccircle cx='135' cy='48' r='.5' opacity='.18'/%3E%3Ccircle cx='126' cy='51' r='.45' opacity='.14'/%3E%3Ccircle cx='130' cy='59' r='.4' opacity='.12'/%3E%3C/g%3E%3C/svg%3E");
+    --cpb-frost-bl: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 84' fill='none'%3E%3Cg stroke='%23f1f5f9' stroke-linecap='round'%3E%3Cpath d='M0 81L30 70M1 84L17 58M11 84L36 62M23 83L5 50M0 68L40 78M4 74L22 44M31 81L14 60M0 57L28 46M17 79L50 73M7 62L32 34' stroke-width='.55' stroke-opacity='.24'/%3E%3Cpath d='M2 78L12 81L8 66M14 82L3 70L22 73M0 71L16 62L5 54' stroke-width='.45' stroke-opacity='.32'/%3E%3C/g%3E%3Cg fill='%23f8fafc'%3E%3Ccircle cx='4' cy='80' r='.95' opacity='.58'/%3E%3Ccircle cx='10' cy='76' r='.75' opacity='.5'/%3E%3Ccircle cx='17' cy='79' r='.65' opacity='.44'/%3E%3Ccircle cx='6' cy='71' r='.85' opacity='.5'/%3E%3Ccircle cx='14' cy='69' r='.55' opacity='.4'/%3E%3Ccircle cx='22' cy='75' r='.75' opacity='.42'/%3E%3Ccircle cx='29' cy='78' r='.55' opacity='.36'/%3E%3Ccircle cx='36' cy='74' r='.65' opacity='.3'/%3E%3Ccircle cx='8' cy='63' r='.75' opacity='.42'/%3E%3Ccircle cx='16' cy='61' r='.55' opacity='.32'/%3E%3Ccircle cx='25' cy='66' r='.75' opacity='.28'/%3E%3Ccircle cx='33' cy='68' r='.45' opacity='.22'/%3E%3Ccircle cx='42' cy='77' r='.55' opacity='.24'/%3E%3Ccircle cx='50' cy='72' r='.45' opacity='.18'/%3E%3Ccircle cx='59' cy='76' r='.5' opacity='.14'/%3E%3Ccircle cx='4' cy='55' r='.65' opacity='.34'/%3E%3Ccircle cx='12' cy='53' r='.55' opacity='.26'/%3E%3Ccircle cx='21' cy='57' r='.65' opacity='.22'/%3E%3Ccircle cx='30' cy='59' r='.45' opacity='.16'/%3E%3Ccircle cx='5' cy='46' r='.55' opacity='.24'/%3E%3Ccircle cx='14' cy='44' r='.6' opacity='.2'/%3E%3Ccircle cx='24' cy='48' r='.45' opacity='.14'/%3E%3Ccircle cx='5' cy='36' r='.5' opacity='.16'/%3E%3Ccircle cx='14' cy='33' r='.45' opacity='.12'/%3E%3Ccircle cx='10' cy='25' r='.4' opacity='.1'/%3E%3C/g%3E%3C/svg%3E");
+    --cpb-frost-mist-tr: radial-gradient(ellipse 140px 84px at 100% 0%, rgba(241, 245, 249, 0.14), rgba(226, 232, 240, 0.04) 48%, transparent 74%);
+    --cpb-frost-mist-bl: radial-gradient(ellipse 135px 80px at 0% 100%, rgba(241, 245, 249, 0.13), rgba(226, 232, 240, 0.04) 48%, transparent 74%);
+}
+
+/* Gentle winter sky tint over the base midnight backdrop */
+body {
+    background:
+        radial-gradient(ellipse at 50% -18%, rgba(125, 211, 252, 0.18), transparent 52%),
+        radial-gradient(ellipse at 85% 8%, rgba(196, 181, 253, 0.08), transparent 36%),
+        linear-gradient(180deg, #0a1224 0%, var(--cpb-bg) 48%);
+}
+
+/* Navbar frost highlight, subtle edge mist & delicate icicle rim */
+.cpb-site-nav {
+    border-top: 1px solid rgba(224, 242, 254, 0.16);
+    border-bottom-color: rgba(186, 230, 253, 0.24);
+    background-image:
+        radial-gradient(ellipse 150px 54px at 100% 0%, rgba(241, 245, 249, 0.1), transparent 72%),
+        radial-gradient(ellipse 140px 50px at 0% 100%, rgba(241, 245, 249, 0.09), transparent 72%);
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.22),
+        0 10px 30px rgba(2, 12, 27, 0.35);
+}
+
+.cpb-site-nav::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 9px;
+    pointer-events: none;
+    opacity: 0.52;
+    background-repeat: repeat-x;
+    background-size: 140px 9px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 9' fill='none'%3E%3Cpath d='M0 0H140V1.2C132 1.2 128 1.5 124 4.2C122.4 5.3 121.6 5.3 120.2 3.2C118.4 1 112 1.2 104 1.2C96 1.2 92 2.2 89 6.5C87.8 8.2 86.8 8.2 85.8 5.4C84.2 1.8 78 1.2 68 1.2C59 1.2 55 1.8 52.5 4.4C51.2 5.7 50.2 5.6 49 3.4C47.5 1.3 41 1.2 31 1.2C22 1.2 17 2.2 14.4 7.1C13.3 9 12.1 9 11.1 5.6C9.5 1.6 5 1.2 0 1.2V0Z' fill='url(%23ic)'/%3E%3Cdefs%3E%3ClinearGradient id='ic' x1='70' y1='0' x2='70' y2='9' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23f0f9ff' stop-opacity='.75'/%3E%3Cstop offset='.55' stop-color='%23bae6fd' stop-opacity='.45'/%3E%3Cstop offset='1' stop-color='%237dd3fc' stop-opacity='.05'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+}
+
+.cpb-site-nav__brand {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    padding-left: 24px !important;
+}
+
+/* Subtle frost star emblem beside nav brand */
+.cpb-site-nav__brand::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 9px;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M10 1.5V18.5M2.6 5.8L17.4 14.2M17.4 5.8L2.6 14.2' stroke='%23bae6fd' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M8.2 3.2L10 5L11.8 3.2M8.2 16.8L10 15L11.8 16.8M4.2 8.2L5.6 6.2L3.3 5.7M15.8 11.8L14.4 13.8L16.7 14.3M15.8 8.2L14.4 6.2L16.7 5.7M4.2 11.8L5.6 13.8L3.3 14.3' stroke='%23e0f2fe' stroke-width='1.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='10' cy='10' r='1.6' fill='%23fde68a'/%3E%3C/svg%3E");
+}
+
+/* Hero Antigravity-style corner frost & faint snow-dusted bottom edge */
+.hero-section::after,
+.portal-hero::after,
+.court-hero-pattern::after,
+.hero-pattern::after,
+.tactical-grid::after,
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-position: top right, bottom left, top right, bottom left, bottom center;
+    background-size: 190px 110px, 180px 105px, 240px 140px, 230px 135px, 100% 10px;
+    background-image:
+        var(--cpb-frost-tr),
+        var(--cpb-frost-bl),
+        radial-gradient(ellipse 200px 120px at 100% 0%, rgba(241, 245, 249, 0.13), transparent 72%),
+        radial-gradient(ellipse 190px 115px at 0% 100%, rgba(241, 245, 249, 0.12), transparent 72%),
+        linear-gradient(to top, rgba(224, 242, 254, 0.11) 0px, transparent 10px);
+}
+
+.hero-banner {
+    position: relative;
+}
+
+/* Subtle frost-dusted pill buttons */
+.home-primary-link,
+.archive-actions a {
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.34),
+        0 10px 35px rgba(2, 132, 199, 0.14);
+}
+
+/* Wide panels across homepage + subpages (Government, History, Support, Archive, Security Dispatch) */
+.home-intro-panel,
+.home-join-panel,
+.archive-card,
+.contact-section,
+main section.bg-white.rounded-xl,
+main .card,
+#about .bg-gray-100.rounded-lg,
+main section .rounded-2xl.border {
+    position: relative;
+    border-top-color: var(--cpb-frost-border) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.32),
+        inset 0 18px 28px -22px var(--cpb-frost-sheen),
+        0 18px 46px rgba(0, 0, 0, 0.24) !important;
+}
+
+.home-intro-panel::before,
+.home-join-panel::before,
+.archive-card::before,
+.contact-section::before,
+main section.bg-white.rounded-xl::before,
+main .card::before,
+#about .bg-gray-100.rounded-lg::before,
+main section .rounded-2xl.border::before {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 26px;
+    width: min(215px, 46%);
+    height: 16px;
+    pointer-events: none;
+    z-index: 2;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    filter: drop-shadow(0 2px 4px rgba(14, 165, 233, 0.2));
+    background-image: var(--cpb-snow-cap-wide);
+}
+
+main .card:nth-of-type(even)::before {
+    left: auto;
+    right: 26px;
+    transform: scaleX(-1);
+}
+
+/* Medium & grid cards across homepage + all subpages */
+.home-status-card,
+.home-card,
+.home-season-grid article,
+.stat-card,
+.stats-card,
+.faq-card,
+main .nav-link,
+main .nav-card,
+main article.bg-white.rounded-xl,
+#services .bg-white.rounded-lg {
+    position: relative;
+    border-top-color: rgba(226, 232, 240, 0.32) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.28),
+        inset 0 12px 20px -18px rgba(186, 230, 253, 0.2),
+        0 14px 36px rgba(0, 0, 0, 0.2);
+}
+
+/* Security & Justice cards keep their agency accent border colors while adding frost + snow */
+.court-card,
+.investigation-card,
+.inmate-card {
+    position: relative;
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.24),
+        inset 0 12px 20px -18px rgba(226, 232, 240, 0.16),
+        0 14px 36px rgba(0, 0, 0, 0.22);
+}
+
+.home-status-card::before,
+.home-card::before,
+.home-season-grid article::before,
+.stat-card::before,
+.stats-card::before,
+.faq-card::before,
+main .nav-link::before,
+main .nav-card::before,
+main article.bg-white.rounded-xl::before,
+#services .bg-white.rounded-lg::before,
+.court-card::before,
+.investigation-card::before,
+.inmate-card::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: 18px;
+    width: 106px;
+    height: 14px;
+    pointer-events: none;
+    z-index: 2;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    filter: drop-shadow(0 1px 3px rgba(56, 189, 248, 0.18));
+    background-image: var(--cpb-snow-cap-sm);
+}
+
+.home-status-card::before,
+.home-card:nth-child(even)::before,
+.home-season-grid article:nth-child(even)::before,
+.stat-card:nth-child(even)::before,
+.stats-card:nth-child(even)::before,
+.faq-card:nth-child(even)::before,
+main .nav-link:nth-child(even)::before,
+main .nav-card:nth-child(even)::before,
+main article.bg-white.rounded-xl:nth-child(even)::before,
+#services .bg-white.rounded-lg:nth-child(even)::before,
+.court-card:nth-child(even)::before,
+.investigation-card:nth-child(even)::before,
+.inmate-card:nth-child(even)::before {
+    left: auto;
+    right: 18px;
+    transform: scaleX(-1);
+}
+
+/* Overflow-hidden cards: inner snow drift clear of rounded corners */
+.agency-card,
+.wanted-card,
+#projects .bg-white.rounded-lg {
+    position: relative;
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.26),
+        0 14px 40px rgba(0, 0, 0, 0.24);
+}
+
+.agency-card::before,
+.wanted-card::before,
+#projects .bg-white.rounded-lg::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 24px;
+    width: 112px;
+    height: 10px;
+    pointer-events: none;
+    z-index: 2;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-image: var(--cpb-snow-cap-inner);
+}
+
+.agency-card:nth-child(even)::before,
+#projects .bg-white.rounded-lg:nth-child(even)::before {
+    left: auto;
+    right: 24px;
+    transform: scaleX(-1);
+}
+
+/* Antigravity-style edge & corner frost overlay inside large panels */
+.home-intro-panel::after,
+.home-join-panel::after,
+.archive-card::after,
+.contact-section::after,
+main section.bg-white.rounded-xl::after,
+main .card::after,
+#about .bg-gray-100.rounded-lg::after,
+main section .rounded-2xl.border::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 1;
+    background-repeat: no-repeat;
+    background-position: top right, bottom left, top right, bottom left;
+    background-size: 140px 84px, 140px 84px, 100% 100%, 100% 100%;
+    background-image:
+        var(--cpb-frost-tr),
+        var(--cpb-frost-bl),
+        var(--cpb-frost-mist-tr),
+        var(--cpb-frost-mist-bl);
+}
+
+/* Compact corner frost for medium/grid cards so it stays neatly in the outer padding */
+.home-status-card::after,
+.home-card::after,
+.home-season-grid article::after,
+main article.bg-white.rounded-xl::after,
+.stat-card::after,
+.stats-card::after,
+.faq-card::after,
+main .nav-link::after,
+main .nav-card::after,
+#services .bg-white.rounded-lg::after,
+#projects .bg-white.rounded-lg::after,
+.court-card::after,
+.investigation-card::after,
+.inmate-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.78;
+    background-repeat: no-repeat;
+    background-position: top right, bottom left, top right, bottom left;
+    background-size: 98px 58px, 98px 58px, 100% 100%, 100% 100%;
+    background-image:
+        var(--cpb-frost-tr),
+        var(--cpb-frost-bl),
+        var(--cpb-frost-mist-tr),
+        var(--cpb-frost-mist-bl);
+}
+
+/* Security agency & wanted cards: ultra-compact corner frost clear of top-right badges & CTA buttons */
+.agency-card::after,
+.wanted-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.62;
+    background-repeat: no-repeat;
+    background-position: top right, bottom left, top right, bottom left;
+    background-size: 76px 46px, 76px 46px, 100% 100%, 100% 100%;
+    background-image:
+        var(--cpb-frost-tr),
+        var(--cpb-frost-bl),
+        radial-gradient(ellipse 95px 55px at 100% 0%, rgba(241, 245, 249, 0.1), transparent 72%),
+        radial-gradient(ellipse 95px 55px at 0% 100%, rgba(241, 245, 249, 0.1), transparent 72%);
+}
+
+.wanted-card::after {
+    background-position: bottom left, bottom left;
+    background-size: 86px 52px, 100% 100%;
+    background-image:
+        var(--cpb-frost-bl),
+        radial-gradient(ellipse 105px 60px at 0% 100%, rgba(241, 245, 249, 0.11), transparent 72%);
+}
+
+.home-card:hover,
+.faq-card:hover,
+main .nav-link:hover,
+main .nav-card:hover {
+    border-color: rgba(186, 230, 253, 0.56) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(240, 249, 255, 0.42),
+        0 18px 42px rgba(56, 189, 248, 0.12) !important;
+}
+
+/* Footer: soft snow drift along top border + cozy muted holiday lights */
+.cpb-footer {
+    position: relative;
+    border-top-color: rgba(224, 242, 254, 0.25);
+    background:
+        radial-gradient(ellipse at 50% 0%, rgba(125, 211, 252, 0.08), transparent 46%),
+        #070a12;
+}
+
+.cpb-footer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -6px;
+    height: 11px;
+    pointer-events: none;
+    background-repeat: repeat-x;
+    background-size: 260px 11px;
+    opacity: 0.85;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 11' fill='none'%3E%3Cpath d='M0 7C26 4 50 2 80 4.5C110 7 132 2 168 3.5C204 5 232 3 260 7V11H0V7Z' fill='url(%23fs)'/%3E%3Cpath d='M0 7C26 4 50 2 80 4.5C110 7 132 2 168 3.5C204 5 232 3 260 7' stroke='%23f0f9ff' stroke-opacity='.58' stroke-width='1'/%3E%3Cdefs%3E%3ClinearGradient id='fs' x1='130' y1='2' x2='130' y2='11' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%23f0f9ff' stop-opacity='.55'/%3E%3Cstop offset='.6' stop-color='%23bae6fd' stop-opacity='.25'/%3E%3Cstop offset='1' stop-color='%23070a12' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3C/svg%3E");
+}
+
+/* Subtle warm distant holiday lights along the top edge of the footer */
+.cpb-footer::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 14px;
+    pointer-events: none;
+    opacity: 0.72;
+    background-repeat: repeat-x;
+    background-size: 220px 14px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 14' fill='none'%3E%3Cpath d='M0 1C28 7 56 7 84 1C112 7 140 7 168 1C190 6 206 6 220 1' stroke='%2394a3b8' stroke-opacity='.22' stroke-width='.8'/%3E%3Ccircle cx='28' cy='5.5' r='1.7' fill='%23fde68a' fill-opacity='.8'/%3E%3Ccircle cx='56' cy='5.5' r='1.7' fill='%23bae6fd' fill-opacity='.8'/%3E%3Ccircle cx='112' cy='5.5' r='1.7' fill='%23fda4af' fill-opacity='.75'/%3E%3Ccircle cx='140' cy='5.5' r='1.7' fill='%2386efac' fill-opacity='.75'/%3E%3Ccircle cx='194' cy='4.8' r='1.7' fill='%23fde68a' fill-opacity='.8'/%3E%3C/svg%3E");
+}
+
+/* Tiny holly/winter sprig next to footer brand */
+.cpb-footer__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cpb-footer__brand::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    flex: none;
+    opacity: 0.88;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M4 13C4.5 9.5 7 7 10 6.5C9.5 9.8 7 12.5 4 13Z' fill='%234ade80' fill-opacity='.65'/%3E%3Cpath d='M16 13C15.5 9.5 13 7 10 6.5C10.5 9.8 13 12.5 16 13Z' fill='%2322c55e' fill-opacity='.55'/%3E%3Ccircle cx='10' cy='6.4' r='1.6' fill='%23f87171'/%3E%3Ccircle cx='8.2' cy='5.3' r='1.2' fill='%23fca5a5'/%3E%3Ccircle cx='11.8' cy='5.3' r='1.2' fill='%23fb7185'/%3E%3C/svg%3E");
+}
+
+.cpb-footer__bottom {
+    align-items: center;
+}
+
+/* Snow canvas overlay (pointer-events: none so it never blocks interactions) */
+#cpb-snow-canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 60;
+    transition: opacity 0.3s ease;
+}
+
+html[data-cpb-snow="off"] #cpb-snow-canvas {
+    opacity: 0;
+}
+
+/* Subtle footer button to toggle ambient snow */
+.cpb-winter-toggle {
+    appearance: none;
+    background: rgba(186, 230, 253, 0.08);
+    border: 1px solid rgba(186, 230, 253, 0.24);
+    border-radius: 999px;
+    color: #bae6fd;
+    font: 600 11px/1 Inter, system-ui, sans-serif;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.cpb-winter-toggle:hover {
+    background: rgba(186, 230, 253, 0.16);
+    border-color: rgba(186, 230, 253, 0.45);
+    color: #f0f9ff;
+}
+
+.cpb-winter-toggle[aria-pressed="false"] {
+    color: #94a3b8;
+    border-color: rgba(148, 163, 184, 0.22);
+    background: rgba(15, 23, 42, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #cpb-snow-canvas {
+        display: none;
+    }
+}

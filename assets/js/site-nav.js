@@ -24,6 +24,11 @@
     theme.href = new URL('assets/css/site-theme.css', root).href;
     document.head.append(theme);
 
+    const winterTheme = document.createElement('link');
+    winterTheme.rel = 'stylesheet';
+    winterTheme.href = new URL('assets/css/winter-theme.css', root).href;
+    document.head.append(winterTheme);
+
     const nav = document.createElement('nav');
     nav.className = 'cpb-site-nav';
     nav.dataset.cpbSiteNav = '';
@@ -94,4 +99,9 @@
     const oldFooter = document.querySelector('body > footer');
     if (oldFooter) oldFooter.replaceWith(footer);
     else document.body.append(footer);
+
+    const winterScript = document.createElement('script');
+    winterScript.src = new URL('assets/js/winter-frost.js', root).href;
+    winterScript.defer = true;
+    document.body.append(winterScript);
 })();
