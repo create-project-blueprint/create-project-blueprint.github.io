@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Rules — Create: Project Blueprint</title>
+    <meta name="description" content="CPB Season 1 server rules. Respect, PvP, death loot, builds, fair play, machines, spawn, staff enforcement, and have fun.">
+    <link rel="icon" type="image/png" href="assets/image/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background: #f8fafc; min-height: 100vh; }
+        :root { --primary-blue:#2563eb; --secondary-blue:#3b82f6; --accent-blue:#1d4ed8; --light-blue:#eff6ff; --dark-blue:#1e40af; --navy:#1e3a8a; --slate:#64748b; }
+        .nav-link { transition: all 0.3s ease; background: white; border: 1px solid #e2e8f0; }
+        .nav-link:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(37,99,235,0.15); border-color: var(--primary-blue); }
+        .title-font { font-family: 'Poppins', sans-serif; }
+        .custom-shadow { box-shadow: 0 4px 15px rgba(37,99,235,0.2); }
+        .hero-section { background: linear-gradient(135deg, var(--primary-blue) 0%, var(--navy) 100%); position: relative; overflow: hidden; }
+        .hero-section::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('assets/image/banner.png') center/cover no-repeat; opacity: 0.2; z-index: 1; }
+        .hero-content { position: relative; z-index: 2; }
+        .rule-card { background: white; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .rule-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.06); border-color: var(--secondary-blue); }
+        .rule-header { background: var(--light-blue); border-bottom: 1px solid #e2e8f0; }
+        .rule-number { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 8px; background: var(--primary-blue); color: white; font-weight: 700; font-size: 0.875rem; }
+        .rule-body { padding: 1.25rem 1.5rem; }
+        .rule-title { font-family: 'Poppins', sans-serif; color: #1e293b; }
+        .rule-list { margin: 0; padding-left: 1.25rem; color: #475569; }
+        .rule-list li { margin-bottom: 0.5rem; line-height: 1.6; }
+        .rule-list li:last-child { margin-bottom: 0; }
+        .rule-list li::marker { color: var(--secondary-blue); font-weight: 700; }
+        .footer-note { font-style: italic; color: var(--navy); font-weight: 600; letter-spacing: 0.025em; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header (legacy inline fallback; enhanced by assets/js/site-nav.js) -->
+    <header class="bg-white shadow-lg border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg flex items-center justify-center custom-shadow">
+                        <span class="text-white font-bold text-xl title-font"><img src="assets/image/favicon.png" alt=""></span>
+                    </div>
+                    <h1 class="text-3xl font-bold text-gray-800 title-font">Create: Project Blueprint</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">Home</a>
+                    <a href="government.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">Government</a>
+                    <a href="history.html" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">History</a>
+                    <a href="rules.html" class="text-blue-600 font-medium transition-colors duration-300">Rules</a>
+                    <a href="server-security/" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">Security &amp; Justice</a>
+                    <a href="co/" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">Companies</a>
+                    <a href="support/" class="text-gray-600 hover:text-blue-600 font-medium transition-colors duration-300">Support</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white py-16">
+        <div class="hero-content max-w-6xl mx-auto px-6 text-center">
+            <p class="text-blue-100 font-medium uppercase tracking-wider text-sm">CPB Season 1</p>
+            <h2 class="text-4xl font-bold mb-4 title-font mt-2">📜 Server Rules</h2>
+            <p class="text-blue-100 max-w-2xl mx-auto">The community standards for CPB Season 1. Read them before you play, and ask staff if anything is unclear.</p>
+        </div>
+    </section>
+    <!-- Rules Content -->
+    <main class="flex-1 py-12">
+        <div class="max-w-4xl mx-auto px-6 space-y-8">
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">1. Respect Other Players</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Harassment, hate speech, slurs, bigotry, and targeted abuse are prohibited.</li>
+                        <li>Don't deliberately ruin another player's experience.</li>
+                        <li>Keep chat and player interactions appropriate for a general Minecraft community.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">2. PvP, Raiding &amp; War</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>PvP, stealing, and raiding are permitted.</li>
+                        <li>Griefing, destruction of builds, and large-scale attacks are only permitted during an officially declared war.</li>
+                        <li>Spawn-killing, repeated targeting, and harassment are prohibited.</li>
+                        <li>All wars must follow the official declaration and grace-period requirements.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">3. Death Loot</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Items dropped when a player dies belong to that player.</li>
+                        <li>Do not take another player's death loot without permission or clear evidence that it has been abandoned.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">4. Builds &amp; Property</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Ask before building near another player's property.</li>
+                        <li>Do not destroy, modify, or interfere with another player's builds or machines without permission.</li>
+                        <li>Use the world map and build-plans channel to coordinate locations.</li>
+                        <li>Respect established claims and agreed project boundaries.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">5. Fair Play</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>No hacked clients, X-ray, duplication glitches, or exploiting unintended mechanics.</li>
+                        <li>Only use mods included in the official server modpack.</li>
+                        <li>Additional performance or accessibility mods require staff approval.</li>
+                        <li>Do not use exploits to gain an unfair advantage.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">6. Machines &amp; Automation</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Build responsibly and avoid unnecessarily excessive server load.</li>
+                        <li>Do not intentionally create lag machines or contraptions designed to disrupt the server.</li>
+                        <li>Report broken or exploitable mechanics to staff rather than abusing them.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">7. Spawn &amp; Shared Areas</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Do not grief, vandalize, or obstruct spawn.</li>
+                        <li>Keep public areas, roads, railways, and shared infrastructure accessible.</li>
+                        <li>Ask before modifying community builds or public facilities.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">8. Staff &amp; Enforcement</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Follow reasonable staff instructions.</li>
+                        <li>Do not interfere with staff investigations or moderation.</li>
+                        <li>Report rule violations and technical issues to staff.</li>
+                        <li>Staff may take action against behavior that seriously disrupts the server, even if it is not explicitly listed here.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-header px-6 py-4">
+                    <h2 class="text-xl font-bold text-gray-800 title-font">9. Have Fun</h2>
+                </div>
+                <div class="rule-body">
+                    <ul class="rule-list list-disc">
+                        <li>Build things, make friends, start projects, and enjoy the chaos.</li>
+                        <li>Be considerate of other players.</li>
+                        <li>Remember that everyone is here to have a good time.</li>
+                    </ul>
+                    <p class="mt-4 text-xl font-bold title-font text-center text-gray-800 footer-note">Play. Build. Create.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (legacy inline fallback; enhanced by assets/js/site-nav.js) -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center">
+                <p class="text-gray-300">
+                    Copyright © 2025 CreateModFan154 All Rights Reserved. For full license see it
+                    <a href="https://github.com/ctbe-team/ctbe-team.github.io/blob/main/LICENSE.md"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-blue-400 hover:text-blue-300 underline transition-colors duration-300">
+                        here
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+    <script src="assets/js/site-nav.js"></script>
+</body>
+</html>
+

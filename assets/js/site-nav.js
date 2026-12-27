@@ -9,6 +9,7 @@
         ['Home', 'index.html'],
         ['Government', 'government.html'],
         ['History', 'history.html'],
+        ['Rules', 'rules.html'],
         ['Season 3.1', 'whens3.1.html'],
         ['Mainland', 'mainland.html'],
         ['Companies', 'co/'],
@@ -23,11 +24,6 @@
     theme.rel = 'stylesheet';
     theme.href = new URL('assets/css/site-theme.css', root).href;
     document.head.append(theme);
-
-    const winterTheme = document.createElement('link');
-    winterTheme.rel = 'stylesheet';
-    winterTheme.href = new URL('assets/css/winter-theme.css', root).href;
-    document.head.append(winterTheme);
 
     const nav = document.createElement('nav');
     nav.className = 'cpb-site-nav';
@@ -87,6 +83,7 @@
                 </div></div>
                 <div><h2 class="cpb-footer__heading">Project</h2><div class="cpb-footer__links">
                     <a href="${new URL('government.html', root).href}">Governance</a>
+                    <a href="${new URL('rules.html', root).href}">Server Rules</a>
                     <a href="${new URL('server-security/', root).href}">Security &amp; Justice</a>
                     <a href="${new URL('server-security/portal/', root).href}">Staff portal · sign-in required</a>
                 </div></div>
